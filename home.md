@@ -1,4 +1,4 @@
-# UoM COMP90054 Contest Project
+# UoM COMP90054 Contest Project-Introduction
 
 Table of contents
 
