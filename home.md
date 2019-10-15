@@ -26,9 +26,9 @@ Enemy Pacman - positive value, enemy ghost - negative value, foods and capsules 
 The designing of our VI approach went through 3 stages.<br> 
 Stage1:<br> 
 Pitfall: All our agents are offensive, and they won’t go back before they eating all the opposite foods. Improvement: We set some rewards to the middle line in the map, so our agents will come back to our own section thus assuring the foods carried can be transformed into scores. By adjusting the value of rewards for the middle line, we can control the agents come back just after eating any assigned number of foods.
-Stage2:<br> 
+<br> Stage2:<br> 
 Pitfall: In this stage, our agents would come back but they sometimes keep trying to eat more foods even the gotten foods (scores + foods being carried) are enough. Once the score of one team reaches (total number of foods) / 2 - 2, the game is over directly. The agents don’t really need to eat the remaining two foods, and they should go back as soon as possible. Improvement: By changing the rewards of the remaining two foods to 0, the agents will go back after getting enough foods.
-Stage3:<br> 
+<br> Stage3:<br> 
 In the third stage, we designed two strategies for VI. Both of them performed better than the MCT and AQ algorithms when competing with the baseline team and staff-teams.<br> 
 The performance of the two strategies differ. For the first strategy, both the two agents offend most of the time. For the second strategy, when there is no sign that any of our foods were eaten, both the agents offend. Once the agents find that any of our food disappeared, the defensive agent will come back to the position where the disappeared food locates. So it has more chances to find the enemy Pacman and defeat it.<br> 
 Agents using the first strategy (offend all the time) often get more scores while agents using the second strategy (one defends once any danger was detected) commonly get fewer scores, but win more games. The results are shown below.<br> 
