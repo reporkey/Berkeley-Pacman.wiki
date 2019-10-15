@@ -33,10 +33,7 @@ In the third stage, we designed two strategies for VI. Both of them performed be
 The performance of the two strategies differ. For the first strategy, both the two pacmans offend most of the time. For the second strategy, when there is no sign that any of our foods were eaten, both the pacmans offend. Once the pacmans find that any of our food disappeared, the defensive pacman will come back to the position where the disappeared food locates. So it has more chances to find the enemy Pacman and defeat it.<br> 
 Pacmans using the first strategy (offend all the time) often get more scores while pacmans using the second strategy (one defends once any danger was detected) commonly get fewer scores, but win more games. The results are shown below.<br> 
 <br>
-| header | header |
-| ------ | ------ |
-| cell | cell |
-| cell | cell | 
+<img src="https://s2.ax1x.com/2019/10/16/KP7XAe.png" width = "600" height = "80" alt="" align=center /><br>
 <img src="https://s2.ax1x.com/2019/10/16/KP7R7F.png" width = "600" height = "150" alt="" align=center /><br>
 Finally, we chose to use the second strategy because it wins more games for us against staff teams, and that’s what we are more interested in.<br>
 ## 5. Conclusions and Reflections
