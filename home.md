@@ -42,7 +42,7 @@ There are still many ways to improve all of these approaches, like setting bette
 In the course of our work, all three of us in the team contributed. We didn’t work in isolation, but communicated with each other frequently. All the achievements are the result of our joint efforts.
 ## 7. Reference
 [1]Guillaume Chaslot, Sander Bakkes, Istvan Szita and Pieter Spronck∗  Monte-Carlo Tree Search: A New Framework for Game AI
-Universiteit Maastricht / MICC P.O. Box 616, NL-6200 MD Maastricht, The Netherlands.
+Universiteit Maastricht / MICC P.O. Box 616, NL-6200 MD Maastricht, The Netherlands.<br>
 [2] Melo, Francisco S. "Convergence of Q-learning: a simple proof" (PDF).<br> 
 [3] Unimelb COMP90054 Tim Miller AI Planning for Autonomy 8-9. Markov Decision Processes (MDPs)
 ## 8. Youyube Presentation
