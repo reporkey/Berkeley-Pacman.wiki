@@ -8,7 +8,7 @@
 2.3 Value Iteration
 
 ## 3. Approach Evolution and Experiments
-3.1 Approach Monte Carlo Tree Search
+### 3.1 Approach Monte Carlo Tree Search
 3.2 Approach Approximate Q-learning
 3.3 Value Iteration
 
