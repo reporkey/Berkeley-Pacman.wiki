@@ -2,26 +2,28 @@
 
 ## 1. Introduction
 
-## 2. Design Choices
-### 2.1 Approach Monte Carlo Tree Search
-### 2.2 Approach Approximate Q-learning
-### 2.3 Value Iteration
+## 2. Approach Monte Carlo Tree Search
+### 2.1 Theory
+### 2.2 Evolution and Experiments
 
-## 3. Approach Evolution and Experiments
-### 3.1 Approach Monte Carlo Tree Search
-### 3.2 Approach Approximate Q-learning
-### 3.3 Value Iteration
+## 3. Approach Approximate Q-learning
+### 3.1 Theory
+### 3.2 Evolution and Experiments
 
-## 4. Conclusions and Reflections
+## 4. Approach Value Iteration
+### 4.1 Theory
+### 4.2 Evolution and Experiments
 
-## 5. Specification
+## 5. Conclusions and Reflections
 
-## 6. Reference
+## 6. Specification
 
-## 7. Youyube Presentation
+## 7. Reference
+
+## 8. Youyube Presentation
   Link to youtube
 
-## 8. Team Members
+## 9. Team Members
   - Zichun Zhu - zichunz@student.unimelb.edu.au - 784145
   - Xinmiao Zhang - xinmiaoz@student.unimelb.edu.au - 990601
   - Zhuorui Cai - zhuoruic@student.unimelb.edu.au - 1003142
