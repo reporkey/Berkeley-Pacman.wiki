@@ -35,6 +35,7 @@ Pacmans using the first strategy (offend all the time) often get more scores whi
 <br>
 ![KP7kWR.png](https://s2.ax1x.com/2019/10/16/KP7kWR.png)<br>
 ![KP7R7F.png](https://s2.ax1x.com/2019/10/16/KP7R7F.png)<br>
+<img src="https://s2.ax1x.com/2019/10/16/KP7R7F.th.png" width = "300" height = "200" alt="" align=center />
 Finally, we chose to use the second strategy because it wins more games for us against staff teams, and that’s what we are more interested in.<br>
 ## 5. Conclusions and Reflections
 After comparing so many technologies: MCT, AQ, VI, and MCT with AQ, we finally decided to use the VI approach with the second strategy as the final submitted version.<br> 
