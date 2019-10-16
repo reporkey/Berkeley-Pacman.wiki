@@ -20,7 +20,7 @@ of the MDP to a terminating state. This therefore assumes that the search tree i
 finite, but versions for infinitely large trees exist in which we just execute for some
 time and then estimate the outcome.
 
-4. Back propagate: Finally, the value of the node is backpropagated to the root node,
+4. Back propagation: Finally, the value of the node is backpropagated to the root node,
 updating the value of each ancestor node on the way using expected value.
 
 ## Implementaions
