@@ -3,10 +3,10 @@ Value Iteration is a Model-based approach. It’s a method of generating a movin
 
 ## Evolution and Experiments
 
-### Build map
+#### Build map
 The first step is to build a map that each cell are assigned with different rewards according its content. The given value of rewards is the initial value of Q for each cell.
 
-#### Reward
+##### Reward
 * Enemy Pacman - positive value
 * enemy ghost - negative value
 * food lost penalty - negative value * number of carrying food
@@ -16,10 +16,10 @@ The first step is to build a map that each cell are assigned with different rewa
 
 Note that the value of rewards are given differently for different agents. So that they could act differently.
 
-### Iteration
+#### Iteration
 During iteration the Q value of all cells (except wall) keeps updating. Until ran out of time budget which is 1s in this game.
 
-### Build Policies
+#### Build Policies
 Then the map of rewards can leads to a policies map: the policy (action) of a cell is towards to the max Q value around it.
 
 
