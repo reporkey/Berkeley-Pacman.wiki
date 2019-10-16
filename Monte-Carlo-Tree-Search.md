@@ -45,4 +45,4 @@ In order to expand more nodes in a unit time, we do not corcern other agents' mo
 ### Performance
 
 ![MCTS](uploads/40400b940e80f4ce77a6d950d730f363/MCTS.jpg)<br>
-**Table3: VI Against the Baseline Team**<br>
+Table: VI Against the Baseline Team<br>
