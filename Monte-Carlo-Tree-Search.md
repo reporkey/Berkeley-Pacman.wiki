@@ -44,6 +44,6 @@ The main issue here is comlexity. To get a value iteration solution is slow, and
 In order to expand more nodes in a unit time, we do not corcern other agents' movement. So that we only need to call value iteration when the rewards on map changes, which is only caused by the only agent.
 ## Performance
 ![MCTS](uploads/8f321676f4640ddb8924ef1b1ef2455e/MCTS.gif)<br>
-Demo: Red-AQ Team Blue-Baseline Team<br>
+Demo: Red-MCTS Team Blue-Baseline Team<br>
 ![MCTS](uploads/40400b940e80f4ce77a6d950d730f363/MCTS.jpg)<br>
-Table: VI Team Against the Baseline Team in random 10 games<br>
+Table: MCTS Team Against the Baseline Team in random 10 games<br>
