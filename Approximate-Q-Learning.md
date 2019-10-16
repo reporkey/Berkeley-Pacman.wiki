@@ -11,4 +11,4 @@ The performance is not good as MCTS.<br>
 ![AQ](uploads/a30dfd2c3305137cfb4b2c1398c176fa/AQ.gif)<br>
 Demo: Red-AQ Team   Blue-Baseline Team<br>
 <br>![AQ](uploads/a5f5feecee50e924f41f88f3febad596/AQ.jpg)<br>
-Table: AQ team Against the Baseline Team<br>
+Table: AQ team Against the Baseline Team in Random 10 games<br>
