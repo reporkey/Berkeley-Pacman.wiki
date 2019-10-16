@@ -42,7 +42,7 @@ We designed a enemy predict function. The game has "fog of war", but we still ca
 
 
 <br>
-<img src="https://s2.ax1x.com/2019/10/16/KkZYRJ.png" alt="KkZYRJ.png" border="0" width = "600" height = "100" alt="" align=center /><br>
+<img src="https://s2.ax1x.com/2019/10/16/KkZYRJ.png" alt="KkZYRJ.png" border="0" width = "300" height = "70" alt="" align=center /><br>
 **（Table3: VI Against Baseline Teams)**<br>
 <img src="https://s2.ax1x.com/2019/10/16/KP7R7F.png" width = "600" height = "160" alt="" align=center /><br>
 **（Table4: VI Against Staff Teams)**<br>
