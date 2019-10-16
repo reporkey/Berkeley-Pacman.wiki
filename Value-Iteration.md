@@ -38,7 +38,7 @@ Then the map of rewards can leads to a policies map: the policy (action) of a ce
 3.  Pitfall: Defencer does not correctly chase invaders, because it are not able to perceive the correct position of invaders.
 
     Improvement:
-We designed a enemy predict function. The game has "fog of war", but we still can infer the enemy position if one of our defending food disappeared. An enemy must to be there in last time step. With a set of agentes positions, our defender has more chances to find the enemy Pacman and defeat it. 
+We designed a enemy predict function. The game has "fog of war", but we still can infer the enemy position if one of our defending food disappeared. An enemy must to be there in last time step. With a set of agentes positions, our defender has more chances to find the enemy Pacman and defeat it.<br> 
 After comparing these three approaches, we finally chose VI as our final approach. The performance of our VI-submitted version is shown below.<br>
 
 <br>
