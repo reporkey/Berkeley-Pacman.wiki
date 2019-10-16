@@ -1,8 +1,13 @@
-### 4.1 Theory
+## Theory
 Value Iteration is a Model-based approach. It’s a method of generating a moving policy over an MDP (Markov Decision Processes). The key step during the process is to find the optimal value function V* solving the Bellman equations.[3] Bellman equations can be modified slightly, so they become Q-functions in Q learning. Thus, VI and Q-learning have certain things in common. 
-### 4.2 Evolution and Experiments
+## Evolution and Experiments
 We firstly built a map of the game and assigned different rewards to positions where different items locate. For different items, the values are different. 
-Enemy Pacman - positive value, enemy ghost - negative value, foods and capsules - positive value, walls- none value, etc. By iterations, our pacmans are trained to try to get as many rewards as possible, eventually acting intelligently. And by adjusting the value of rewards, we can generate different offensive and defensive strategies.<br>
+### Reward
+* Enemy Pacman - positive value
+* enemy ghost - negative value
+* foods and capsules - positive value
+* walls- none value
+Reward given are different to different agents. ~~By iterations, our pacmans are trained to try to get as many rewards as possible, eventually acting intelligently.~~ And by adjusting the value of rewards, we can generate different offensive and defensive strategies.<br>
 The designing of our VI approach went through 3 stages.<br> 
 Stage1:<br> 
 Pitfall: All our pacmans are offensive, and they won’t go back before they eating all the opposite foods. Improvement: We set some rewards to the middle line in the map, so our pacmans will come back to our own section thus assuring the foods carried can be transformed into scores. By adjusting the value of rewards for the middle line, we can control the pacmans come back just after eating any assigned number of foods.
