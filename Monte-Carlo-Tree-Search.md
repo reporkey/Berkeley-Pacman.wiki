@@ -46,4 +46,4 @@ In order to expand more nodes in a unit time, we do not corcern other agents' mo
 ![MCTS](uploads/8f321676f4640ddb8924ef1b1ef2455e/MCTS.gif)<br>
 Demo: Red-MCTS Team Blue-Baseline Team<br>
 ![MCTS](uploads/40400b940e80f4ce77a6d950d730f363/MCTS.jpg)<br>
-Table: MCTS Team Against the Baseline Team in random 10 games<br>
+Table: MCTS Team Against the Baseline Team in random 10 Games<br>
