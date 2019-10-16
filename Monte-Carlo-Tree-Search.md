@@ -5,7 +5,6 @@ Monte Carlo Tree search (MCTS) is an _anytime_ algorithm to slove Markov decisio
 MDPs can be represented as trees (or graphs), called ExpectiMax trees. MCTS is the processes to build the tree and find the most valuable branch.
 
 ![MCT illustration](./mct_illustration.png)
-
 (Figure source: https://www.aaai.org/Papers/AIIDE/2008/AIIDE08-036.pdf)
 
 A vanilla MCTS procedure iterates following four steps until terminate:
