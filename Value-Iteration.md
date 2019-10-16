@@ -44,6 +44,6 @@ After comparing these three approaches, we finally chose VI as our final approac
 ![VI](uploads/b1f72e7ebe8d13cc710c807ebe7a06c4/VI.gif)<br> 
 Demo: Red-VI Team Blueteam: Staff_super_team<br>
 <br>![VI](uploads/824efbfbb9030f1c4c25102b26b3bc54/VI.jpg)<br>
-VI Team Against the Baseline Team in Random 10 Games<br>
+Table: VI Team Against the Baseline Team in Random 10 Games<br>
 ![VI_vs_Staff](uploads/8ba4de4bcd896cb15a848b53b48211e7/VI_vs_Staff.jpg)<br>
-VI Team Against the Staff Teams in Random 5 Games<br>
+Table: VI Team Against the Staff Teams in Random 5 Games<br>
