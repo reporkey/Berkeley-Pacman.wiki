@@ -42,3 +42,7 @@ https://gitlab.eng.unimelb.edu.au/zichunz/comp90054-pacman/tree/c471ca58779d59be
 Given policies to simulate, it at least able to walk out from born place:). 
 The main issue here is comlexity. To get a value iteration solution is slow, and also the simulation may call multiple times of value iteration. Thus it end up with only a dozen of expend nodes in 1s. It's risky to believe the action because of its high variance. 
 In order to expand more nodes in a unit time, we do not corcern other agents' movement. So that we only need to call value iteration when the rewards on map changes, which is only caused by the only agent.
+### Performance
+
+![MCTS](uploads/40400b940e80f4ce77a6d950d730f363/MCTS.jpg)<br>
+**Table3: VI Against the Baseline Team**<br>
