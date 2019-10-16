@@ -1,7 +1,7 @@
-## Theory
+### Theory
 Value Iteration is a Model-based approach. It’s a method of generating a moving policy over an MDP (Markov Decision Processes). The key step during the process is to find the optimal value function V* solving the Bellman equations.[3] Bellman equations can be modified slightly, so they become Q-functions in Q learning. Thus, VI and Q-learning have certain things in common. 
 
-## Evolution and Experiments
+### Evolution and Experiments
 
 #### Build map
 The first step is to build a map that each cell are assigned with different rewards according its content. The given value of rewards is the initial value of Q for each cell.
@@ -23,7 +23,7 @@ During iteration the Q value of all cells (except wall) keeps updating. Until ra
 Then the map of rewards can leads to a policies map: the policy (action) of a cell is towards to the max Q value around it.
 
 
-## Implementations:
+### Implementations:
 <br>
 The designing of our VI approach went through 3 stages.<br> 
 
