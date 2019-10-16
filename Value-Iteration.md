@@ -2,16 +2,31 @@
 Value Iteration is a Model-based approach. It’s a method of generating a moving policy over an MDP (Markov Decision Processes). The key step during the process is to find the optimal value function V* solving the Bellman equations.[3] Bellman equations can be modified slightly, so they become Q-functions in Q learning. Thus, VI and Q-learning have certain things in common. 
 
 ## Evolution and Experiments
-We firstly built a map of the game and assigned different rewards to positions where different items locate. For different items, the values are different. 
-### Reward
+
+### Build map
+The first step is to build a map that each cell are assigned with different rewards according its content. The given value of rewards is the initial value of Q for each cell.
+
+#### Reward
 * Enemy Pacman - positive value
 * enemy ghost - negative value
 * food lost penalty - negative value * number of carrying food
 * foods and capsules - positive value
 * mid line (delivery line) - positive value * number of carrying food
 * walls- none value
-Reward given are different to different agents. ~~By iterations, our pacmans are trained to try to get as many rewards as possible, eventually acting intelligently.~~ And by adjusting the value of rewards, we can generate different offensive and defensive strategies.<br>
+
+Note that the value of rewards are given differently for different agents. So that they could act differently.
+
+### Iteration
+During iteration the Q value of all cells (except wall) keeps updating. Until ran out of time budget which is 1s in this game.
+
+### Build Policies
+Then the map of rewards can leads to a policies map: the policy (action) of a cell is towards to the max Q value around it.
+
+
+## Implementations:
+<br>
 The designing of our VI approach went through 3 stages.<br> 
+
 Stage1:<br> 
 Pitfall: All our pacmans are offensive, and they won’t go back before they eating all the opposite foods. Improvement: We set some rewards to the middle line in the map, so our pacmans will come back to our own section thus assuring the foods carried can be transformed into scores. By adjusting the value of rewards for the middle line, we can control the pacmans come back just after eating any assigned number of foods.
 <br> Stage2:<br> 
