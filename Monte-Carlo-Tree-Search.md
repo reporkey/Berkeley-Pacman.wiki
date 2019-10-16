@@ -43,6 +43,7 @@ Given policies to simulate, it at least able to walk out from born place:).
 The main issue here is comlexity. To get a value iteration solution is slow, and also the simulation may call multiple times of value iteration. Thus it end up with only a dozen of expend nodes in 1s. It's risky to believe the action because of its high variance. 
 In order to expand more nodes in a unit time, we do not corcern other agents' movement. So that we only need to call value iteration when the rewards on map changes, which is only caused by the only agent.
 ### Performance
-
+![MCTS](uploads/8f321676f4640ddb8924ef1b1ef2455e/MCTS.gif)<br>
+Demo: Red-AQ Team Blue-Baseline Team
 ![MCTS](uploads/40400b940e80f4ce77a6d950d730f363/MCTS.jpg)<br>
 Table: VI Team Against the Baseline Team in random 10 games<br>
