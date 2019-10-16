@@ -43,7 +43,7 @@ We designed a enemy predict function. The game has "fog of war", but we still ca
 
 <br>
 <img src="https://s2.ax1x.com/2019/10/16/KkZYRJ.png" alt="KkZYRJ.png" border="0" width = "600" height = "90" alt="" align=center /><br>
-**（Table3: VI Against Baseline Teams)**<br>
-<img src="https://s2.ax1x.com/2019/10/16/KkZ6RH.png" alt="KkZ6RH.png" border="0" width = "600" height = "400" alt="" align=center /><br>
-**（Table4: VI Against Staff Teams)**<br>
+**(Table3: VI Against Baseline Teams)**<br>
+<img src="https://s2.ax1x.com/2019/10/16/KkZ6RH.png" alt="KkZ6RH.png" border="0" width = "600" height = "200" alt="" align=center /><br>
+**(Table4: VI Against Staff Teams)**<br>
 Finally, we chose to use the second strategy because it wins more games for us against staff teams, and that’s what we are more interested in.<br>
