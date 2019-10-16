@@ -1,7 +1,7 @@
 ### Theory
 Value Iteration is a Model-based approach. It’s a method of generating a moving policy over an MDP (Markov Decision Processes). The key step during the process is to find the optimal value function V* solving the Bellman equations.[3] Bellman equations can be modified slightly, so they become Q-functions in Q learning. Thus, VI and Q-learning have certain things in common. 
 
-#### Evolution and Experiments
+### Evolution and Experiments
 
 #### Build map
 The first step is to build a map that each cell are assigned with different rewards according its content. The given value of rewards is the initial value of Q for each cell.
@@ -24,12 +24,12 @@ Then the map of rewards can leads to a policies map: the policy (action) of a ce
 
 
 ### Implementations:
-<br>
-The designing of our VI approach went through 3 stages.<br> 
+**The developing of our VI approach went through 3 versions.**
 
-Stage1:<br> 
+####Version 1: 
 Pitfall: All our pacmans are offensive, and they won’t go back before they eating all the opposite foods. Improvement: We set some rewards to the middle line in the map, so our pacmans will come back to our own section thus assuring the foods carried can be transformed into scores. By adjusting the value of rewards for the middle line, we can control the pacmans come back just after eating any assigned number of foods.
-<br> Stage2:<br> 
+
+####Stage2: 
 Pitfall: In this stage, our pacmans would come back but they sometimes keep trying to eat more foods even the gotten foods (scores + foods being carried) are enough. Once the score of one team reaches (total number of foods) / 2 - 2, the game is over directly. The pacmans don’t really need to eat the remaining two foods, and they should go back as soon as possible. Improvement: By changing the rewards of the remaining two foods to 0, the pacmans will go back after getting enough foods.
 <br> Stage3:<br> 
 In the third stage, we designed two strategies for VI. Both of them performed better than the MCT and AQ algorithms when competing with the baseline team and staff-teams.<br> 
