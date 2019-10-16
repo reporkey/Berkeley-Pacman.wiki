@@ -40,10 +40,10 @@ Then the map of rewards can leads to a policies map: the policy (action) of a ce
     Improvement:
 We designed a enemy predict function. The game has "fog of war", but we still can infer the enemy position if one of our defending food disappeared. An enemy must to be there in last time step. With a set of agentes positions, our defender has more chances to find the enemy Pacman and defeat it.<br> 
 ### Performance
-After comparing these three approaches, we finally chose VI as our final approach. The performance of our VI-submitted version is shown below.<br>
+After comparing these three approaches, we finally chose VI as our final approach as it has the best performance. The performance of our VI-submitted version is shown below.<br>
 ![VI](uploads/b1f72e7ebe8d13cc710c807ebe7a06c4/VI.gif)<br> 
 **(Demo Redteam: VI  Blueteam: Staff_super_team)**
-![VI](uploads/824efbfbb9030f1c4c25102b26b3bc54/VI.jpg)<br>
-**(Table3: VI Against Baseline Teams)**<br>
+<br>![VI](uploads/824efbfbb9030f1c4c25102b26b3bc54/VI.jpg)<br>
+**(Table: VI Team Against the Baseline Team)**<br>
 ![VI_vs_Staff](uploads/8ba4de4bcd896cb15a848b53b48211e7/VI_vs_Staff.jpg)<br>
-**(Table4: VI Against Staff Teams)**<br>
+**(Table: VI Team Against the Staff Teams)**<br>
