@@ -11,6 +11,7 @@ The process of approximate Q-learning training was not smooth.
 The pacmans stop eating opposite foods in a certain food-eating stage after about 100- rounds training. It’s a problem caused by rewards setting - the rewards are too sparse (there were only score counted, which is the number of food successfully returned). Theoretically speaking, it shouldn't have been a problem, because most commonly used RLs are able to handle it automatically. However, it can lead to a longer term of training to converge estimate and variance, which appears that the “pacmans stop eating”. So, we made a decision to add more frequent, small pieces of rewards to speed up learning.
 
 After fixing the problem, the performance of the AQ algorithm still was not very good. There are some possible reasons: 
+
 1. As our model of RL is linear, the dependence between features can lead to worse performance. 
 2. The setting of rewards is not excellent. 
 3. The training is not enough.
