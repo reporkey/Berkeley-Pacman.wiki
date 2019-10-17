@@ -22,8 +22,8 @@ Overall the performance is not good as MCTS.
 https://gitlab.eng.unimelb.edu.au/zichunz/comp90054-pacman/tree/approxq
 
 #### Demo
-    Red-AQ: Team
-    Blue-Baseline: Team
+    Red: Approx Q
+    Blue: Baseline
 ![AQ](uploads/a30dfd2c3305137cfb4b2c1398c176fa/AQ.gif)
 
 #### Result: AQ team Against the Baseline Team in Random 10 Games
