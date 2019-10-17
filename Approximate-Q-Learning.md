@@ -18,6 +18,7 @@ After fixing the problem, the performance of the AQ algorithm still was not very
 
 ### Performance
 Overall the performance is not good as MCTS.
+
 https://gitlab.eng.unimelb.edu.au/zichunz/comp90054-pacman/tree/approxq
 
 #### Demo
