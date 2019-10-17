@@ -26,7 +26,6 @@ Then the map of rewards can leads to a policies map: the policy (action) of a ce
 ### Implementations:
 **During implemtation we found some issues.**
 
-
 1.  Pitfall: They do not go back before they eating all the opposite foods. 
 
     Improvement: We set some rewards to the middle line in the map, so our pacmans will go back to our own section thus assuring the foods carried can be transformed into scores. By adjusting the value of rewards for the middle line, we can control the pacmans go back just after eating certain number of foods.
@@ -38,9 +37,10 @@ Then the map of rewards can leads to a policies map: the policy (action) of a ce
 3.  Pitfall: Defencer does not correctly chase invaders, because it are not able to perceive the correct position of invaders.
 
     Improvement:
-We designed a enemy predict function. The game has "fog of war", but we still can infer the enemy position if one of our defending food disappeared. An enemy must to be there in last time step. With a set of agentes positions, our defender has more chances to find the enemy Pacman and defeat it.<br> 
+We designed a enemy predict function. The game has "fog of war", but we still can infer the enemy position if one of our defending food disappeared. An enemy must to be there in last time step. With a set of agentes positions, our defender has more chances to find the enemy Pacman and defeat it.
+
 ### Performance
-After comparing these three approaches, we finally chose VI as our final approach as it has the best performance. The performance of our submitted VI version is shown below.<br>
+After comparing these three approaches, we finally chose VI as our final approach as it has the best performance. The performance of our submitted VI version is shown below.
 
 #### Demo: Red-VI Team Blueteam: Staff_super_team
 ![VI](uploads/b1f72e7ebe8d13cc710c807ebe7a06c4/VI.gif)
@@ -49,5 +49,5 @@ After comparing these three approaches, we finally chose VI as our final approac
 ![VI](uploads/824efbfbb9030f1c4c25102b26b3bc54/VI.jpg)
 
 #### Result: VI Team Against the Staff Teams in Random 5 Games
-![VI_vs_Staff](uploads/8ba4de4bcd896cb15a848b53b48211e7/VI_vs_Staff.jpg)<br>
+![VI_vs_Staff](uploads/8ba4de4bcd896cb15a848b53b48211e7/VI_vs_Staff.jpg)
 
