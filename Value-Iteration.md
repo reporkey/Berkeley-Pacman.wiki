@@ -6,7 +6,7 @@ Value Iteration is a Model-based approach. It’s a method of generating a movin
 #### Build map
 The first step is to build a map that each cell are assigned with different rewards according its content. The given value of rewards is the initial value of Q for each cell.
 
-Reward
+**Reward**
 -   Enemy Pacman - positive value
 -   Enemy ghost - negative value
 -   Food lost penalty - negative value * number of carrying food
