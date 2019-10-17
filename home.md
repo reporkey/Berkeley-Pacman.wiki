@@ -24,7 +24,7 @@ Universiteit Maastricht / MICC P.O. Box 616, NL-6200 MD Maastricht, The Netherla
 [2] Melo, Francisco S. "Convergence of Q-learning: a simple proof" (PDF).<br> 
 [3] Unimelb COMP90054 Tim Miller AI Planning for Autonomy 8-9. Markov Decision Processes (MDPs)
 ## 8. Youyube Presentation
-  Link to youtube
+https://youtu.be/HvROm0785lU
 
 ## 9. Team Members
   - Zichun Zhu - zichunz@student.unimelb.edu.au - 784145
