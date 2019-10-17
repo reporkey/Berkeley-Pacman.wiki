@@ -43,8 +43,9 @@ We designed a enemy predict function. The game has "fog of war", but we still ca
 After comparing these three approaches, we finally chose VI as our final approach as it has the best performance. The performance of our submitted VI version is shown below.
 
 #### Demo: 
-    Red-VI Team Blueteam
-    Staff_super_team
+    Red: VI Team
+    Blueteam: Staff_super_team
+    
 ![VI](uploads/b1f72e7ebe8d13cc710c807ebe7a06c4/VI.gif)
 
 #### Result: VI Team Against the Baseline Team in Random 10 Games
