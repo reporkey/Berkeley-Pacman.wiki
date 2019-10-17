@@ -28,7 +28,7 @@ updating the value of each ancestor node on the way using expected value.
 ### Embedded reinforcement learning
 https://gitlab.eng.unimelb.edu.au/zichunz/comp90054-pacman/tree/5f10ebf6a8e9818253a1d0c0a337ed90963675fc
 
-Reward: we directly use the Q-value from Approx Q as the rewards. Therefore in fact the simulation is replaced by evaluetion from Approx Q. And also in this implementaiton "Expandsion" and "Simulation" consider all visible agents (<5 manhattan distance). Enemy agent use the same funcion of evalution in simulation, but get a negative value. During back propagation, we take the method of Flat Monte Carlo Tree Search that calculate the average reward of all children and pick the maximum one as the best action. The aim of this is trying to take benefits fo weight update from reinforcement, but since this whole system is complex, any change of the structure may influence the overall preformance.
+Reward: we directly use the Q-value from Approx Q as the rewards. Therefore in fact the simulation is replaced by evaluetion from Approx Q. And also in this implementaiton "Expandsion" and "Simulation" consider all visible agents (<5 manhattan distance). Enemy agent use the same funcion of evalution in simulation, but get a negative value. During back propagation, we take the method of Flat Monte Carlo Tree Search that calculate the average reward of all children and pick the maximum one as the best action. The aim of this is trying to take benefits of weight update from reinforcement, but since this whole system is complex, any change of the structure may influence the overall preformance.
 
 ### Naive (discarded)
 https://gitlab.eng.unimelb.edu.au/zichunz/comp90054-pacman/tree/be400abe9a0b71707f2cd214097ed271fbf10c93
