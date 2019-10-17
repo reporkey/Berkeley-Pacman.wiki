@@ -42,6 +42,8 @@ We designed a enemy predict function. The game has "fog of war", but we still ca
 ### Performance
 After comparing these three approaches, we finally chose VI as our final approach as it has the best performance. The performance of our submitted VI version is shown below.
 
+https://gitlab.eng.unimelb.edu.au/zichunz/comp90054-pacman/tree/submission-contest
+
 #### Demo: 
     Red: VI Team
     Blueteam: Staff_super_team
